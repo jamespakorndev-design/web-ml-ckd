@@ -126,4 +126,4 @@ with st.sidebar:
     - GFR
     - Urine Output
     """)
-    st.caption("พัฒนาโดยผู้เชี่ยวชาญ Data Science & Web UI/UX")
+    st.caption("Develop by JamesPakorn@PSU")
